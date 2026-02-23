@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "obsidian-memory": {
+      "command": "node",
+      "args": ["/Users/das/Documents/dev/tool_obsidian-mcp/dist/index.js"],
+      "env": {
+        "OBSIDIAN_VAULT": "/Users/das/Documents/mac-obsidian"
+      }
+    }
+  }
+}
