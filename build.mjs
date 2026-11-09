@@ -10,8 +10,7 @@ await build({
   target: 'node18',
   outfile: 'dist/index.js',
   format: 'cjs',
-  // @modelcontextprotocol/sdk はバンドルに含める（ESMのため）
-  // node_modules の他パッケージは external にする
+  // native modules & heavy deps are external
   packages: 'external'
 })
 
